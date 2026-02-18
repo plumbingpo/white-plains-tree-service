@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://whiteplainstreeservices.com/sitemap.xml
